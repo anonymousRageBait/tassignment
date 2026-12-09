@@ -1,0 +1,4 @@
+H1: Employees working in routine environments will exhibit a stronger preference for AI-set performance targets than for human-set performance targets, compared to employees working in dynamic environments.
+H2: Employees in routine environments will achieve higher performance under AI-set targets compared to human-set targets, whereas this difference will diminish in dynamic environments.
+H3: The effect of work environment on employees’ preference for AI-set performance targets vs. human-set performance targets is mediated by perceived accuracy.
+H4: The relationship between working environments and employees’ preference is moderated by familiarity with AI.
